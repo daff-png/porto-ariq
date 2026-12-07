@@ -1,0 +1,311 @@
+{
+  "profile": {
+    "name": "Ariq Rozandhiya",
+    "positioning": [
+      "Engineering & Operations",
+      "Heavy Equipment Maintenance",
+      "Operational Excellence"
+    ],
+    "headline": "Turning technical understanding into operational value.",
+    "intro": "I'm Ariq Rozandhiya, a Heavy Equipment Maintenance Engineering student interested in equipment reliability, maintenance systems, and operational improvement.",
+    "location": "Indonesia",
+    "portrait": {
+      "src": "/images/portrait.jpg",
+      "alt": "Portrait of Ariq Rozandhiya",
+      "label": "PORTRAIT / TO BE UPDATED"
+    }
+  },
+  "about": {
+    "headline": "From equipment to the system around it.",
+    "paragraphs": [
+      "I am pursuing an Applied Bachelor degree in Heavy Equipment Maintenance Engineering (TRPAB) at Politeknik Astra.",
+      "My learning journey combines hands-on maintenance exposure, engineering projects, and organizational leadership.",
+      "I am particularly interested in how maintenance decisions influence equipment availability, reliability, productivity, and cost — and how structured problem-solving can turn operational challenges into measurable improvements."
+    ],
+    "education": {
+      "degree": "D-IV Teknologi Rekayasa Pemeliharaan Alat Berat (TRPAB)",
+      "school": "Politeknik Astra, Indonesia",
+      "stage": "Final-year student"
+    },
+    "interests": [
+      "Maintenance Management",
+      "Heavy Equipment Engineering",
+      "Equipment Reliability",
+      "Operational Excellence",
+      "Continuous Improvement",
+      "Project Management"
+    ]
+  },
+  "experience": [
+    {
+      "organisation": "United Tractors",
+      "role": "Industrial Internship",
+      "period": "September 2026 – June 2027",
+      "status": "ongoing",
+      "description": "Industrial internship in the heavy equipment industry. Specific responsibilities, technical exposure, projects, and measurable outcomes will be added progressively as the internship develops.",
+      "achievements": []
+    },
+    {
+      "organisation": "HIMMA TRPAB",
+      "role": "Head of Student Association",
+      "period": "December 2025 – December 2026",
+      "status": "completed",
+      "description": "Led organizational direction, execution, coordination, and performance reviews across a 57-person management team.",
+      "achievements": []
+    },
+    {
+      "organisation": "KKNT Merajut Nusantara — LLDIKTI Region III",
+      "role": "Engineering Volunteer",
+      "period": "29 July – 12 August 2025",
+      "status": "completed",
+      "description": "Selected as a participant in the KKNT Merajut Nusantara program organized by LLDIKTI Region III in Riung, Ngada Regency, East Nusa Tenggara.",
+      "achievements": [
+        "Conducted basic maintenance and servicing of Dongfeng diesel engines used on local fishing boats.",
+        "Assisted in diagnosing engine issues and proposed practical maintenance recommendations based on field observations.",
+        "Performed basic maintenance on villagers' cars and trucks while promoting preventive maintenance practices.",
+        "Shared basic automotive and fishing boat maintenance knowledge with local communities.",
+        "Contributed to community development initiatives through livestock feed cultivation and cocopeat processing programs.",
+        "Collaborated with multidisciplinary teams to implement sustainable community development projects."
+      ],
+      "images": [
+        {
+          "src": "/images/volunteer-boat.jpg",
+          "alt": "Engineering volunteer activity on a fishing boat, with a cooling system prototype sketch",
+          "label": "Volunteer activity"
+        },
+        {
+          "src": "/images/volunteer-certificate.jpg",
+          "alt": "KKN Tematik Merajut Nusantara III certificate for Ariq Rozandhiya",
+          "label": "Certificate"
+        }
+      ]
+    },
+    {
+      "organisation": "Heavy Equipment Engineering Project",
+      "role": "Project Manager",
+      "period": "March – August 2025",
+      "status": "completed",
+      "description": "Led a 28-member project team developing a payload-weight sensor concept for fertilizer trucks, translating user needs into an engineering project and coordinating execution.",
+      "achievements": []
+    },
+    {
+      "organisation": "United Tractors",
+      "role": "On-the-Job Training",
+      "period": "March – May 2025",
+      "status": "completed",
+      "description": "Gained practical exposure to periodic service and heavy equipment maintenance practices in a workshop environment.",
+      "achievements": [],
+      "images": [
+        {
+          "src": "/images/workshop.jpg",
+          "alt": "Ariq working with hand tools under a tracked machine",
+          "label": "Workshop activity"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Truck Payload Weight Sensor",
+      "category": "Engineering Project / Project Management",
+      "period": "March – August 2025",
+      "status": "completed",
+      "description": "Development of a payload-weight sensor concept for fertilizer trucks, informed by user needs and structured engineering problem-solving.",
+      "role": "Project Manager, coordinating a 28-member team.",
+      "approach": ["A3 problem-solving", "7 Tools", "QCDSM"],
+      "sections": [
+        {
+          "heading": "Problem statement",
+          "body": ""
+        },
+        {
+          "heading": "Project objectives",
+          "body": ""
+        },
+        {
+          "heading": "User requirements",
+          "body": ""
+        },
+        {
+          "heading": "Engineering approach",
+          "body": "A3 problem-solving, 7 Tools, and QCDSM."
+        },
+        {
+          "heading": "Design and implementation",
+          "body": ""
+        },
+        {
+          "heading": "Individual contribution",
+          "body": "Project Manager, coordinating a 28-member team."
+        }
+      ],
+      "results": [],
+      "images": [
+        {
+          "src": "/images/payload-overview.jpg",
+          "alt": "Title graphic of the fertilizer distribution load monitoring design",
+          "label": "Project documentation"
+        },
+        {
+          "src": "/images/payload-sensor.jpg",
+          "alt": "Sensor mounting design alternatives",
+          "label": "Project documentation"
+        },
+        {
+          "src": "/images/payload-data.jpg",
+          "alt": "Data input flow and sample GPS data",
+          "label": "Project documentation"
+        },
+        {
+          "src": "/images/payload-plan.jpg",
+          "alt": "Activity plan presentation",
+          "label": "Project documentation"
+        },
+        {
+          "src": "/images/payload-simulation.jpg",
+          "alt": "Team reviewing a simulation result",
+          "label": "Project documentation"
+        },
+        {
+          "src": "/images/payload-presentation.jpg",
+          "alt": "Project presentation in class",
+          "label": "Project documentation"
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "ΔT-RAD",
+      "category": "IoT / Condition Monitoring / Data Analysis",
+      "period": "",
+      "status": "",
+      "description": "An IoT-based radiator monitoring concept combining ESP32, Firebase, and machine learning.",
+      "role": "",
+      "approach": [
+        "ESP32",
+        "Firebase",
+        "Linear regression",
+        "Temperature-difference monitoring"
+      ],
+      "sections": [
+        {
+          "heading": "Background",
+          "body": ""
+        },
+        {
+          "heading": "System architecture",
+          "body": "ESP32-based data acquisition with Firebase integration, monitoring temperature difference."
+        },
+        {
+          "heading": "Data acquisition",
+          "body": "ESP32-based."
+        },
+        {
+          "heading": "Model development",
+          "body": "Linear regression model."
+        },
+        {
+          "heading": "Validation",
+          "body": ""
+        },
+        {
+          "heading": "Limitations and future development",
+          "body": ""
+        }
+      ],
+      "results": [
+        "Prediction error of approximately 1.10°C",
+        "Prototype budget below IDR 2 million"
+      ],
+      "images": [
+        {
+          "src": "",
+          "alt": "Prototype / equipment",
+          "label": "Prototype / equipment"
+        },
+        {
+          "src": "",
+          "alt": "System documentation",
+          "label": "System documentation"
+        }
+      ],
+      "links": []
+    }
+  ],
+  "leadership": {
+    "headline": "Make the direction clear. Make the work count.",
+    "position": "Former Head of HIMMA TRPAB — Politeknik Astra",
+    "philosophy": "Arah jelas. Kerja guna. Hasil nyata.",
+    "metrics": [
+      {
+        "value": "57",
+        "label": "Management team members"
+      },
+      {
+        "value": "238",
+        "label": "Total association members"
+      },
+      {
+        "value": "7",
+        "label": "Organizational divisions"
+      }
+    ],
+    "highlights": [
+      "Organizational planning",
+      "Team coordination",
+      "Program execution",
+      "Performance review",
+      "Target versus realization",
+      "Root-cause analysis",
+      "Corrective actions"
+    ],
+    "images": [
+      {
+        "src": "/images/association-head.jpg",
+        "alt": "Poster of Ariq Rozandhiya as head of the TRPAB student association",
+        "label": "Head of association"
+      },
+      {
+        "src": "/images/association-review.jpg",
+        "alt": "Ariq presenting a work program performance review",
+        "label": "Organization activity"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "group": "Maintenance & Equipment",
+      "items": [
+        "Heavy Equipment Maintenance",
+        "Periodic Service",
+        "Maintenance Practices",
+        "Condition Monitoring Concepts"
+      ]
+    },
+    {
+      "group": "Analysis & Improvement",
+      "items": [
+        "Structured Problem Solving",
+        "Operational Analysis",
+        "Project Planning",
+        "Continuous Improvement"
+      ]
+    },
+    {
+      "group": "Project & Leadership",
+      "items": [
+        "Project Management",
+        "Team Coordination",
+        "Program Execution",
+        "Performance Review"
+      ]
+    }
+  ],
+  "contact": {
+    "headline": "Let's build something useful.",
+    "email": "arozandhiya@gmail.com",
+    "linkedin": "https://id.linkedin.com/in/ariq-rozandhiya",
+    "github": "",
+    "cv": ""
+  }
+}
