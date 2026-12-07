@@ -29,10 +29,10 @@ export default function CaseStudy({ id, summary, gallery, children }) {
           </button>
         </div>
       </div>
-      {gallery}
       <div id={id} className="case" hidden={!open}>
         {children}
       </div>
+      {gallery}
     </article>
   );
 }

@@ -9,6 +9,9 @@ import portfolio from "../data/portfolio.json";
 export const metadata = {
   title: "Ariq Rozandhiya Portfolio",
   description: portfolio.profile.intro,
+  icons: {
+    icon: { url: "/monogram.svg", type: "image/svg+xml", sizes: "any" },
+  },
 };
 
 export default function RootLayout({ children }) {

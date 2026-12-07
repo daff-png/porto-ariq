@@ -1,4 +1,5 @@
 import Navigation from "../components/navigation";
+import LoadingScreen from "../components/loading-screen";
 import {
   Hero,
   About,
@@ -13,6 +14,10 @@ import portfolio from "../data/portfolio.json";
 export default function Home() {
   return (
     <div id="top">
+      <LoadingScreen />
+      <noscript>
+        <style>{".loading-screen { display: none }"}</style>
+      </noscript>
       <a className="skip" href="#main">
         Skip to content
       </a>

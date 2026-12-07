@@ -32,6 +32,7 @@ export default function Navigation({ name }) {
     <header className="site-header">
       <div className="wrap bar">
         <a href="#top" className="brand" onClick={() => setOpen(false)}>
+          <img src="/monogram.svg" width="32" height="32" alt="" />
           {name}
         </a>
         <button

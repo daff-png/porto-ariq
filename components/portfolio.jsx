@@ -5,6 +5,7 @@ import {
   Download,
   Link2,
   Mail,
+  MapPin,
 } from "lucide-react";
 import data from "../data/portfolio.json";
 import ImageFrame from "./image-frame";
@@ -81,28 +82,39 @@ function Items({ items, className, label }) {
 }
 
 export function Hero() {
+  const ending = "operational value.";
   return (
     <section className="hero" aria-labelledby="hero-title">
-      <div className="hero-text">
-        <p className="meta accent positioning">
-          {profile.positioning.map((text) => (
-            <span key={text}>{text}</span>
-          ))}
-        </p>
-        <h1 id="hero-title">{profile.headline}</h1>
-        <p className="lead">{profile.intro}</p>
-        <div className="actions">
-          <a className="button primary" href="#work">
-            Explore Selected Work <ArrowDown size={16} />
-          </a>
-          <a className="button" href="#contact">
-            Contact Me
-          </a>
-        </div>
-        <p className="meta">Based in {profile.location}</p>
+      <p className="meta accent positioning">
+        {profile.positioning.map((text) => (
+          <span key={text}>{text}</span>
+        ))}
+      </p>
+      <h1 id="hero-title">
+        {profile.headline.endsWith(ending) ? (
+          <>
+            {profile.headline.slice(0, -ending.length)}
+            <em>{ending}</em>
+          </>
+        ) : (
+          profile.headline
+        )}
+      </h1>
+      <p className="lead">{profile.intro}</p>
+      <div className="actions">
+        <a className="button primary" href="#work">
+          Explore Selected Work <ArrowDown size={16} />
+        </a>
+        <a className="button" href="#contact">
+          Contact Me
+        </a>
       </div>
       <div className="portrait">
         <ImageFrame image={profile.portrait} portrait />
+        <p className="portrait-location meta">
+          <MapPin size={13} aria-hidden="true" />
+          Based in {profile.location}
+        </p>
       </div>
     </section>
   );
